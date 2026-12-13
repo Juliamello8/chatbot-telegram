@@ -1,6 +1,6 @@
 # Bot de Clima no Telegram (n8n + OpenWeather)
 
-Esse é o chatbot que montei no n8n para o desafio da pós Graduação da Rocketseat.
+Esse é o chatbot que montei no n8n para o desafio da pós-graduação da Rocketseat.
 Como funciona: você manda o nome de uma cidade para o bot no Telegram e ele responde com a temperatura atual, que vem da API da OpenWeather.
 
 O bot é o [@clima_rocketseat_bot](https://t.me/clima_rocketseat_bot), mas ele só responde quando o meu n8n e o ngrok estão ligados.
